@@ -1,0 +1,5 @@
+{
+  "name": "CyberChat Anonymous",
+  "description": "A secure, real-time anonymous chat platform with room-based communication and end-to-end encryption.",
+  "requestFramePermissions": []
+}
